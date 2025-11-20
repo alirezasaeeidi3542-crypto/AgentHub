@@ -1,0 +1,14 @@
+# Mother Agent
+
+A smart agent builder powered by Qwen3 and Streamlit.
+
+## Setup
+- Install dependencies: pip install -r requirements.txt
+- Run: streamlit run dashboard.py
+
+## Features
+- Create child agents
+- Chat with Qwen3
+- Monitor agents
+- Manage workflows
+
